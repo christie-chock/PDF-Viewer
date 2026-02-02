@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Viewer - Print All Pages Together</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+    <div class="controls">
+        <button id="prev-btn">Previous</button>
+        <div class="page-info">
+            Page: <span id="current-page">1</span> / <span id="total-pages">-</span>
+        </div>
+        <button id="next-btn">Next</button>
+        <button id="print-btn" class="print-btn">
+            <span class="print-icon">🖨️</span> Print This Page
+        </button>
+        <button id="print-all-btn" class="print-all-btn">
+            <span class="print-icon">🖨️</span> Print All Pages
+        </button>
+    </div>
+    
+    <div class="viewer-container">
+        <div class="watermark">VIEW ONLY</div>
+        <canvas id="pdf-canvas"></canvas>
+    </div>
+    
+    <div class="notification" id="notification">
+        Downloading is not allowed
+    </div>
+    
+    <!-- Hidden iframe for printing -->
+    <iframe id="print-frame" style="display:none;"></iframe>
+
+
+    <script src="script1.js"></script>
+</body>
+</html>
